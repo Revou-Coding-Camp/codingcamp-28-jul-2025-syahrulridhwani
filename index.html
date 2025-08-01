@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DesignBySyhrul</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header>
+      <nav class="navbar">
+        <div class="logo">
+          <img src="css/Profil2.png" alt="Logo Syhrul" />
+        </div>
+        <ul class="nav-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#profile">Our Profil</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#message">Message Us</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="home">
+      <div class="overlay"></div>
+      <div class="intro-text">
+        <h1>
+          WELCOME <span id="username">NAMA</span><br />TO WEBSITE DESIGNBYSYHRUL
+        </h1>
+      </div>
+    </section>
+
+    <!-- Profile Section -->
+    <section id="profile">
+      <div class="about-company">
+        <h2>About the Company</h2>
+        <p>
+          DesignBySyhrul is a creative studio that focuses on branding, visual
+          identity, and digital design. We strive to deliver meaningful design
+          that communicates effectively.
+        </p>
+      </div>
+      <div class="vision-mission">
+        <h2>Vision and Mission</h2>
+        <h3>Vision</h3>
+        <p>
+          To become a leading creative studio in Southeast Asia that inspires
+          through design.
+        </p>
+        <h3>Mission</h3>
+        <ul>
+          <li>Deliver excellent design with attention to detail.</li>
+          <li>Empower businesses through creative visuals.</li>
+          <li>Collaborate and innovate with clients globally.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Result Section -->
+    <section class="results" id="portfolio">
+      <h2>MY RESULT</h2>
+      <div class="result-grid">
+        <div class="result-item">
+          <img src="css/8.png" alt="Brand Kit" />
+          <p>Brand Kit Project</p>
+        </div>
+        <div class="result-item">
+          <img src="css/5.png" alt="Event Visual" />
+          <p>Event Visual Series</p>
+        </div>
+        <div class="result-item">
+          <img src="css/6.png" alt="Account Management" />
+          <p>Account Management Series</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Message Form -->
+    <section id="message">
+      <h2>MESSAGE US</h2>
+      <form id="messageForm">
+        <input
+          type="text"
+          id="email"
+          placeholder="Masukkan Email atau Username"
+          required
+        />
+        <input type="date" id="birthdate" required />
+        <textarea
+          id="messageBox"
+          placeholder="Masukkan Pesan Anda"
+          required
+        ></textarea>
+        <button type="submit">Submit</button>
+      </form>
+      <div id="formResult"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="logo">
+        <img src="css/Profil2.png" alt="Logo Syhrul" />
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

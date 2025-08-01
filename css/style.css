@@ -1,0 +1,187 @@
+/* style.css */
+
+#message form,
+#message input,
+#message textarea,
+#message button {
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins";
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: black;
+  color: white;
+  padding: 20px;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.home {
+  position: relative;
+  text-align: center;
+  padding: 320px 20px;
+  background-image: url("/css/Screenshot\ 2025-08-01\ 150805.png");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  overflow: hidden;
+}
+
+.home .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: black; /* atau white, atau rgba sesuai kebutuhan */
+  opacity: 0.5; /* ubah nilai ini untuk mengatur gelap/terangnya latar belakang */
+  z-index: 1;
+}
+
+.home .intro-text {
+  position: relative;
+  z-index: 2; /* pastikan teks di atas overlay */
+}
+
+.intro-text h1 {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.project-thumbnails img {
+  width: 30%;
+  margin: 10px;
+}
+
+#profile {
+  padding: 40px;
+  background-color: #f4f4f4;
+}
+
+.photo-banner img {
+  width: 100%;
+}
+
+.about-company,
+.vision-mission {
+  margin: 20px 0;
+}
+
+.results {
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding: 40px 0;
+}
+
+.result-grid {
+  display: flex;
+  justify-content: center;
+  gap: 180px;
+  flex-wrap: wrap;
+}
+
+.result-item img {
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+}
+
+.result-item p {
+  margin-top: 10px;
+}
+
+#message {
+  background-color: white;
+  padding: 40px;
+  text-align: center;
+}
+
+#message form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+#message input,
+#message textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+#message button {
+  background-color: black;
+  color: white;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+footer {
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+@media (max-width: 768px) {
+  .project-thumbnails img,
+  .result-item img {
+    width: 80%;
+  }
+
+  .result-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 10px;
+  }
+}
